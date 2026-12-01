@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T10:25:44.555109+00:00",
+  "updated_at": "2026-12-01T12:38:19.285977+00:00",
   "prices": {
     "tactix-8-amoled-47": {
       "name": "Tactix 8 AMOLED 47mm",
@@ -19,6 +19,20 @@
     }
   },
   "news": [
+    {
+      "title": "Garmin unveils feature updates for select smartwatches and cycling computers",
+      "source": "Garmin Newsroom",
+      "date": "Tue, 01 Dec 2026",
+      "summary": "OLATHE, Kan./Dec. 1, 2026 – Garmin (NYSE: GRMN) today announced new software and feature updates for select smartwatches, including Venu® 4, vivoactive® 6, fēnix® 8 and fēnix …",
+      "url": "https://www.garmin.com/en-US/newsroom/press-release/sports-fitness/garmin-unveils-feature-updates-for-select-smartwatches-and-cycling-computers/"
+    },
+    {
+      "title": "Garmin unveils GDM 450 panel-mount DME with bright color display",
+      "source": "Garmin Newsroom",
+      "date": "Tue, 01 Dec 2026",
+      "summary": "OLATHE, Kan./Dec. 1, 2026/PR Newswire – Garmin (NYSE: GRMN) today announced the GDM 450, a digital, solid-state, panel-mount distance measuring equipment (DME) system designed…",
+      "url": "https://www.garmin.com/en-US/newsroom/press-release/aviation/garmin-unveils-gdm-450-panel-mount-dme-with-bright-color-display/"
+    },
     {
       "title": "Garmin Signal VHF named Overall Winner in 2026 DAME Design Awards",
       "source": "Garmin Newsroom",
@@ -46,20 +60,6 @@
       "date": "Tue, 03 Nov 2026",
       "summary": "OLATHE, Kan./Nov. 3, 2026/PR Newswire&#160;–&#160;Garmin (NYSE: GRMN) today announced&#160;Descent™&#160;X10, its newest dive computer that provides divers with critical dive …",
       "url": "https://www.garmin.com/en-US/newsroom/press-release/outdoor/garmin-introduces-descent-x10-the-essential-dive-computer-for-underwater-adventures/"
-    },
-    {
-      "title": "Garmin celebrates global digital health innovation at 2026 Garmin Health Summit in Asia",
-      "source": "Garmin Newsroom",
-      "date": "Thu, 29 Oct 2026",
-      "summary": "OLATHE, Kan./Oct. 29, 2026/PR Newswire&#160;–&#160;Garmin (NYSE: GRMN) today announced the recipients of the 2026 Garmin Health Awards, recognizing groundbreaking digital heal…",
-      "url": "https://www.garmin.com/en-US/newsroom/press-release/wearables-health/garmin-health/garmin-celebrates-global-digital-health-innovation-at-2026-garmin-health-summit-in-asia/"
-    },
-    {
-      "title": "Garmin announces third quarter 2026 results",
-      "source": "Garmin Newsroom",
-      "date": "Wed, 28 Oct 2026",
-      "summary": "Schaffhausen, Switzerland/October 28, 2026/PR Newswire – Garmin® Ltd. (NYSE: GRMN), today announced results for the third quarter ended September&#160;26, 2026. Highlights inc…",
-      "url": "https://www.garmin.com/en-US/newsroom/press-release/corporate/garmin-announces-third-quarter-2026-results/"
     }
   ]
 }
