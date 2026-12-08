@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T11:28:38.795329+00:00",
+  "updated_at": "2026-12-08T12:30:00.233388+00:00",
   "prices": {
     "tactix-8-amoled-47": {
       "name": "Tactix 8 AMOLED 47mm",
@@ -19,6 +19,13 @@
     }
   },
   "news": [
+    {
+      "title": "Garmin introduces GSB 20 high-power USB charger with up to 155W total power output",
+      "source": "Garmin Newsroom",
+      "date": "Tue, 08 Dec 2026",
+      "summary": "OLATHE, Kan./Dec. 8, 2026/PR Newswire – Garmin (NYSE: GRMN) today announced the GSB™ 20, a compact dual USB-C charger designed for a wide range of aircraft that delivers up to…",
+      "url": "https://www.garmin.com/en-US/newsroom/press-release/aviation/garmin-introduces-gsb-20-high-power-usb-charger-with-up-to-155w-total-power-output/"
+    },
     {
       "title": "Garmin unveils feature updates for select smartwatches and cycling computers",
       "source": "Garmin Newsroom",
@@ -53,13 +60,6 @@
       "date": "Tue, 10 Nov 2026",
       "summary": "OLATHE, Kan./Nov. 10, 2026/PR Newswire – Garmin (NYSE: GRMN) today announced a first-of-its-kind collaboration with Waze™, the community-driven navigation app used by 200 mill…",
       "url": "https://www.garmin.com/en-US/newsroom/press-release/sports-fitness/garmin-and-waze-team-up-to-amplify-the-power-of-community-driven-awareness-for-cyclists-and-drivers/"
-    },
-    {
-      "title": "Garmin introduces Descent X10, the essential dive computer for underwater adventures",
-      "source": "Garmin Newsroom",
-      "date": "Tue, 03 Nov 2026",
-      "summary": "OLATHE, Kan./Nov. 3, 2026/PR Newswire&#160;–&#160;Garmin (NYSE: GRMN) today announced&#160;Descent™&#160;X10, its newest dive computer that provides divers with critical dive …",
-      "url": "https://www.garmin.com/en-US/newsroom/press-release/outdoor/garmin-introduces-descent-x10-the-essential-dive-computer-for-underwater-adventures/"
     }
   ]
 }
