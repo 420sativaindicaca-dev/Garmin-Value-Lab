@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T12:02:11.652805+00:00",
+  "updated_at": "2026-12-09T13:44:43.971085+00:00",
   "prices": {
     "tactix-8-amoled-47": {
       "name": "Tactix 8 AMOLED 47mm",
@@ -19,6 +19,13 @@
     }
   },
   "news": [
+    {
+      "title": "Year in review: Garmin releases 2026 Garmin Connect Data Report",
+      "source": "Garmin Newsroom",
+      "date": "Wed, 09 Dec 2026",
+      "summary": "OLATHE, Kan./Dec. 9, 2026&#160;–&#160;Garmin (NYSE: GRMN) today released its&#160;2026 Garmin Connect™&#160;Data Report, highlighting overall health and fitness trends from cu…",
+      "url": "https://www.garmin.com/en-US/newsroom/press-release/wearables-health/year-in-review-garmin-releases-2026-garmin-connect-data-report/"
+    },
     {
       "title": "Garmin introduces GSB 20 high-power USB charger with up to 155W total power output",
       "source": "Garmin Newsroom",
@@ -53,13 +60,6 @@
       "date": "Wed, 11 Nov 2026",
       "summary": "OLATHE, Kan./Nov. 11, 2026 – Garmin (NYSE: GRMN) is showing its appreciation for members of the military with the launch of new U.S. Armed Forces watch faces, which feature th…",
       "url": "https://www.garmin.com/en-US/newsroom/press-release/wearables-health/garmin-honors-military-members-with-u-s-armed-forces-watch-faces/"
-    },
-    {
-      "title": "Garmin and Waze team up to amplify the power of community-driven awareness for cyclists and drivers",
-      "source": "Garmin Newsroom",
-      "date": "Tue, 10 Nov 2026",
-      "summary": "OLATHE, Kan./Nov. 10, 2026/PR Newswire – Garmin (NYSE: GRMN) today announced a first-of-its-kind collaboration with Waze™, the community-driven navigation app used by 200 mill…",
-      "url": "https://www.garmin.com/en-US/newsroom/press-release/sports-fitness/garmin-and-waze-team-up-to-amplify-the-power-of-community-driven-awareness-for-cyclists-and-drivers/"
     }
   ]
 }
